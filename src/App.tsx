@@ -19,7 +19,7 @@ function AppContent() {
 
   if (isLoading) {
     return (
-      <div className="flex h-screen items-center justify-center">
+      <div className="flex h-screen items-center justify-center bg-white dark:bg-gray-900">
         <Spinner size="lg" />
       </div>
     );
@@ -27,11 +27,11 @@ function AppContent() {
 
   if (!isAuthenticated) {
     return (
-      <div className="flex h-screen items-center justify-center bg-gray-50">
-        <div className="w-full max-w-sm rounded-xl bg-white p-8 text-center shadow-sm border border-gray-200">
+      <div className="flex h-screen items-center justify-center bg-gray-50 dark:bg-gray-900">
+        <div className="w-full max-w-sm rounded-xl bg-white p-8 text-center shadow-sm border border-gray-200 dark:bg-gray-800 dark:border-gray-700">
           <span className="text-4xl">📋</span>
-          <h1 className="mt-3 text-xl font-bold text-gray-900">TaskFlow</h1>
-          <p className="mt-1 text-sm text-gray-500">
+          <h1 className="mt-3 text-xl font-bold text-gray-900 dark:text-gray-100">TaskFlow</h1>
+          <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
             Welcome! Click below to get started.
           </p>
           <button

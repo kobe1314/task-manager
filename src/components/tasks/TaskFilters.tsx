@@ -1,9 +1,9 @@
+import { useState, useEffect } from 'react';
 import { useTaskStore } from '../../store/useTaskStore';
 import { Input } from '../ui/Input';
 import { Select } from '../ui/Select';
 import { Button } from '../ui/Button';
 import { useDebounce } from '../../hooks/useDebounce';
-import { useState, useEffect } from 'react';
 
 export function TaskFilters() {
   const filters = useTaskStore((s) => s.filters);

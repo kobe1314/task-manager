@@ -43,8 +43,8 @@ export function Tasks() {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h2 className="text-2xl font-bold text-gray-900">Tasks</h2>
-          <p className="mt-1 text-sm text-gray-500">
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">Tasks</h2>
+          <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
             Manage your tasks — {tasks.length} task{tasks.length !== 1 ? 's' : ''}
           </p>
         </div>
@@ -54,7 +54,7 @@ export function Tasks() {
       <TaskFilters />
 
       {error && (
-        <div className="rounded-lg border border-red-200 bg-red-50 p-4 text-sm text-red-700">
+        <div className="rounded-lg border border-red-200 bg-red-50 p-4 text-sm text-red-700 dark:border-red-800 dark:bg-red-900/20 dark:text-red-400">
           {error}
         </div>
       )}
@@ -67,7 +67,6 @@ export function Tasks() {
         isLoading={isLoading}
       />
 
-      {/* Create Modal */}
       <Modal
         isOpen={isFormOpen}
         onClose={() => setIsFormOpen(false)}
@@ -79,7 +78,6 @@ export function Tasks() {
         />
       </Modal>
 
-      {/* Edit Modal */}
       <Modal
         isOpen={!!editingTask}
         onClose={() => setEditingTask(undefined)}
