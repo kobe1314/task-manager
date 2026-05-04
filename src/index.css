@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* Class-based dark mode: toggled by adding .dark to <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Base dark mode body background */
+.dark body {
+  background-color: #111827;
+}
